@@ -8,3 +8,6 @@ The project has two areas:
 
 - [Admin](./Admin) 
 - [Site](./Site)
+
+The project also contains the following sub folders.
+
