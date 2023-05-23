@@ -11,3 +11,10 @@ The project has two areas:
 
 The project also contains the following sub folders.
 
+- [Data](./Data) 
+- [Extensions](./Extensions)
+- [Helpers](./Helpers) 
+- [Middleware](./Middleware)
+- [Models](./Models) 
+- [StartUp](./StartUp)
+
