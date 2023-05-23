@@ -4,6 +4,8 @@ The solution has been created in .NET 7.
 
 The Photography site allows users to view a website displaying photos and to administer the site.
 
+The project is made up of the following:
+
 ### Areas
 
 - [Admin](./Admin) 
