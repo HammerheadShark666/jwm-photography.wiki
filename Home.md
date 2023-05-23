@@ -4,12 +4,12 @@ The solution has been created in .NET 7.
 
 The Photography site allows users to view a website displaying photos and to administer the site.
 
-The project has two areas:
+### Areas
 
 - [Admin](./Admin) 
 - [Site](./Site)
 
-The project also contains the following sub folders.
+### Sub Folders
 
 - [Data](./Data) 
 - [Extensions](./Extensions)
@@ -17,4 +17,14 @@ The project also contains the following sub folders.
 - [Middleware](./Middleware)
 - [Models](./Models) 
 - [StartUp](./StartUp)
+
+### Libraries
+
+The following libraries are used:
+
+- [AutoMapper](https://automapper.org/)
+- [FluentValidation](https://docs.fluentvalidation.net/en/latest/aspnet.html)
+- [Azure.Storage.Blobs](https://docs.microsoft.com/en-us/dotnet/api/overview/azure/storage.blobs-readme) 
+
+
 
