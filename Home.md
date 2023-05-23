@@ -6,7 +6,5 @@ The Photography site allows users to view a website displaying photos and to adm
 
 The project has two areas:
 
-
-Admin
-
-Site
+- [Admin](./Admin) 
+- [Site](./Site)
