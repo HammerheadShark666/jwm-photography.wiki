@@ -14,3 +14,14 @@ The solutions is made up of the following projects.
 - [Dtos](./Admin-Dtos)
 - [Services](./Admin-Services)
 - [Views](./Admin-Views)
+
+
+### Site
+
+The albums home page allows for a new album to be entered and gives access to the search functionality.
+ 
+<img src="https://user-images.githubusercontent.com/103519731/186887471-59e147b4-a461-410e-82d9-6c04ae8d7b3d.PNG" width="500"/>
+ 
+### Albums Search
+
+
