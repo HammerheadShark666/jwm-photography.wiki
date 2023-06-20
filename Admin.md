@@ -10,3 +10,7 @@ The SwanSong Api allows users to manage data about musical artists and albums vi
 The solutions is made up of the following projects.
 
 - [Business](./Admin-Business)
+- [Controllers](./Admin-Controllers)
+- [Dtos](./Admin-Dtos)
+- [Services](./Admin-Services)
+- [Views](./Admin-Views)
