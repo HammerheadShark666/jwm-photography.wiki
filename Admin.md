@@ -3,6 +3,15 @@
  
 The Admin site allows admin users to manage data the photos, galleries and montage that on the main site.
   
+The site has the following functional areas.
+
+- [Home](./Admin-Home)
+- [Photo Import](./Admin-Photo-Import)
+- [Photo Catalogue](./Admin-Photo-Catalogue)
+- [Galleries](./Admin-Galleries)
+- [Montage](./Admin-Montage)
+
+
 The admin area is made up of the following sub folders.
 
 - [Business](./Admin-Business)
@@ -10,10 +19,4 @@ The admin area is made up of the following sub folders.
 - [Dtos](./Admin-Dtos)
 - [Services](./Admin-Services)
 - [Views](./Admin-Views)
-
-
-### Admin Site
-
-The home page shows the latest photos that have been added.
-  
-![Admin-Home-2](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/a54ccb38-23e9-4b03-a5df-80085dcef4b0)
+ 
