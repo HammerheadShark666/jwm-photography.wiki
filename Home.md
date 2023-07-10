@@ -27,7 +27,7 @@ The project is made up of the following:
 
 ### Host
 
-- [Azure(./Azure) 
+- [Azure](./Azure) 
 
 ### Libraries
 
