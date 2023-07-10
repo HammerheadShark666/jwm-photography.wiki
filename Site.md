@@ -1,14 +1,23 @@
 
 ### Overview
-
-The SwanSong Api is a sample project to demonstrate a .NET.
  
-The SwanSong Api allows users to manage data about musical artists and albums via api endpoints.
+The main site allows users to view the sites galleries.  Users can also register to the site, this then
+allows them to add photos selected from galleries or the home page to a favourites page.  Users can also
+create there own galleries, adding photos from there favourites.
   
-The solutions is made up of the following projects.
+The site has the following functional areas.
+
+- [Home](./Site-Home)
+- [Galleries](./Site-Galleries)
+- [Favourites](./Site-Favourites)
+- [User Galleries](./Site-User-Galleries) 
+
+
+The main site area is made up of the following sub folders.
 
 - [Business](./Site-Business)
 - [Controllers](./Site-Controllers)
 - [Dtos](./Site-Dtos)
 - [Services](./Site-Services)
 - [Views](./Site-Views)
+ 
