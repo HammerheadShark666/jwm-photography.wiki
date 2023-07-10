@@ -11,7 +11,7 @@ data for the photo.
 
 ![Admin-Imported-Successful-3](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/c1c78d65-628c-4097-b8f9-539afd939781)
 
-If a photo with already exists in the database with the same name, then it won't be imported. Photos that failed to be imported are shown on 
+If a photo already exists in the database with the same filename, then it won't be imported. Photos that failed to be imported are shown on 
 the Failed to Import tab.
 
 ![Admin-Imported-Failed-2](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/f9bd22e2-9351-408f-9458-e57b37d32cc5)
