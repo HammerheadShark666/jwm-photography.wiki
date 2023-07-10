@@ -1,13 +1,9 @@
 
 ### Overview
-
-The SwanSong Api is a sample project to demonstrate a .NET.
-
-The solution has been created in .Net 6.
-
-The SwanSong Api allows users to manage data about musical artists and albums via api endpoints.
+ 
+The Admin site allows admin users to manage data the photos, galleries and montage that on the main site.
   
-The solutions is made up of the following projects.
+The admin area is made up of the following sub folders.
 
 - [Business](./Admin-Business)
 - [Controllers](./Admin-Controllers)
@@ -18,7 +14,8 @@ The solutions is made up of the following projects.
 
 ### Admin Site
 
-The albums home page allows for a new album to be entered and gives access to the search functionality.
+The home page shows the latest photos that have been added.
+
 
 
 ![Admin-Home](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/0b053557-8275-481a-8c0c-e91ec75eac5f)
