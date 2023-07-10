@@ -21,6 +21,14 @@ The project is made up of the following:
 - [Services](./Services)
 - [StartUp](./StartUp)
 
+### Database
+
+- [Database](./Database) 
+
+### Host
+
+- [Azure(./Azure) 
+
 ### Libraries
 
 The following libraries are used:
