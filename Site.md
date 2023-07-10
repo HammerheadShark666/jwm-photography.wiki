@@ -9,6 +9,7 @@ The site has the following functional areas.
 
 - [Home](./Site-Home)
 - [Galleries](./Site-Galleries)
+- [Login/Register](./Site-Login-Register)
 - [Favourites](./Site-Favourites)
 - [User Galleries](./Site-User-Galleries) 
 
