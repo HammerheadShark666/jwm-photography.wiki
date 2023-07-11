@@ -1,6 +1,6 @@
 ### Overview
 
-The **Photography Admin Controller ** folder provides the controller/actions for accessing the site pages and ajax calls.
+The **Photography Site Admin Controller ** folder provides the controller/actions for accessing the site pages and ajax calls.
 
 The following controllers are present in the project.
 
