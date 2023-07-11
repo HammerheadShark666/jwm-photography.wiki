@@ -3,7 +3,7 @@
 The galleries menu option displays a list of public galleries and if the user is logged in, their private galleries will also be 
 available as menu options.
 
-<img src="https://github.com/HammerheadShark666/jwm-photography/assets/103519731/260d713e-158d-46bf-a3f3-e533df78e98a" width="300">
+<img src="https://github.com/HammerheadShark666/jwm-photography/assets/103519731/260d713e-158d-46bf-a3f3-e533df78e98a" width="500">
 
 
 
