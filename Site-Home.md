@@ -6,4 +6,4 @@ If the user is logged in, then right clicking on a photo will have a popup menu 
 photo to their favourites.  The pop up menu will only appear for photos that are not already favourites.  Photos that are favourites 
 have a heart in the top right corner.
 
-![Site-Home-Page-3](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/d8d11b30-dc48-422e-be13-ee9e4ec3cc3c)
+<img src="https://github.com/HammerheadShark666/jwm-photography/assets/103519731/d8d11b30-dc48-422e-be13-ee9e4ec3cc3c" width="70%">  
