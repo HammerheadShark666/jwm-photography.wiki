@@ -18,8 +18,7 @@ The project is made up of the following:
 - [Helpers](./Helpers) 
 - [Middleware](./Middleware)
 - [Models](./Models) 
-- [Services](./Services)
-- [StartUp](./StartUp)
+- [Services](./Services) 
 
 ### Database
 
