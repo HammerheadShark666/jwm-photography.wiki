@@ -1,9 +1,9 @@
 
 ### Overview
  
-The Admin site allows admin users to manage data the photos, galleries and montage that on the main site.
+The Admin site allows admin users to manage the photos, galleries and montage that on the main site.
   
-The site has the following functional areas.
+The admin site has the following functional areas.
 
 - [Home](./Admin-Home)
 - [Photo Import](./Admin-Photo-Import)
