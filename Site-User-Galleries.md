@@ -2,12 +2,9 @@
 
 Once a user logs into the site they, are able to manage their own galleries.
 
-The user menu allows the user to create a new user gallery or manage an existing user gallery.
-
 ![Site-User-Menu](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/85691e21-3b91-4763-aa68-ddd50798ff0a)
 
-
-
+The user menu allows the user to create a new user gallery or manage an existing user gallery.
 
 ![Site-New-User-Gallery](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/5f754ed7-9111-4799-abf1-60e9b7c6d5d0)
 
