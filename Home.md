@@ -1,8 +1,6 @@
 The Photography site is a sample project to demonstrate .NET MVC
 
-The solution has been created in .NET 7.
- 
-There are two areas to the site, user and admin.
+The solution has been created in .NET 7. 
 
 The project is made up of the following:
 
