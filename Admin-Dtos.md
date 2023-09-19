@@ -2,7 +2,7 @@
 
 The **Photography Site Admin Dto** folder contains the following subfolders and dtos.
 
-###Request
+#### Request
 
 - ExistingPhotoRequest
 - GalleryAddRequest
@@ -10,7 +10,7 @@ The **Photography Site Admin Dto** folder contains the following subfolders and 
 - PhotoFilterRequest
 - UpdatePhotoRequest
 
-###Response
+#### Response
 
 - GalleryActionResponse
 - PhotoPageResponse
