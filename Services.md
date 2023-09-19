@@ -5,7 +5,6 @@ The **Photography Site Services** folder contains global service classes.
 The following services are in the project.
 
 * AccountService
-* BaseService 
 * UserService
 
 ### Code
