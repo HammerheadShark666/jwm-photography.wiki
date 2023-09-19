@@ -16,7 +16,6 @@ The **Photography Site Dto** folder contains the following subfolders and dtos.
 - CameraResponse
 - CatagoryResponse
 - CountryResponse
-
 - FavouriteActionResponse
 - FavouriteResponse
 - FavouritesResponse
