@@ -10,6 +10,10 @@ Helper to map objects using AutoMapper.
  
 Helper to save/delete files to Azure storage container.
 
+### CacheKeys.cs
+
+Constants for the name of data this cached.
+
 ### ConstantMessages.cs
 
 Constants for messages used in the project.
@@ -41,6 +45,10 @@ Helper to add/update monatage plates
 ### PhotoHelper.cs
 
 Helper for photo files.
+
+### ValidatorHelper.cs
+
+Helper to validate an object.
  
 ### Code
 
