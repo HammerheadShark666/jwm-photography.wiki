@@ -4,7 +4,6 @@ The **Photography Site Admin Controller ** folder provides the controller/action
 
 The following controllers are present in the project.
 
-* BaseController
 * GalleryController
 * GalleryPhotoController
 * HomeController 
