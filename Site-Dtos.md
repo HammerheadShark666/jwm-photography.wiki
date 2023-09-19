@@ -2,7 +2,7 @@
 
 The **Photography Site Dto** folder contains the following subfolders and dtos.
 
-###Request
+#### Request
 
 - FavouriteAddRequest
 - UserGalleryAddRequest
@@ -11,7 +11,7 @@ The **Photography Site Dto** folder contains the following subfolders and dtos.
 - UserGalleryRemoveRequest
 - UserGalleryUpdateRequest
 
-###Response
+#### Response
 
 - CameraResponse
 - CatagoryResponse
