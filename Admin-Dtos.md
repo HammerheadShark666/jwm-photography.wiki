@@ -1,6 +1,8 @@
 ### Overview
 
-The **Photography Site Admin Dtos** folder contains the following objects.
+The **Photography Site Admin Dto** folder contains the following objects.
+
+
 
 - CameraDto
 - CategoryDto
