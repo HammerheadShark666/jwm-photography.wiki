@@ -1,14 +1,31 @@
 ### Overview
 
-The **Photography Site Dtos** folder contains the following objects.
+The **Photography Site Dto** folder contains the following subfolders and dtos.
 
-- AddFavouriteDto
-- FavouriteDto
-- FavouritesDto
-- UserGalleriesDto
-- UserGalleryDto
-- UserGalleryNameDto
-- UserGalleryPhotoDto
+###Request
+
+- FavouriteAddRequest
+- UserGalleryAddRequest
+- UserGalleryMovePhotoRequest
+- UserGalleryPhotoRequest
+- UserGalleryRemoveRequest
+- UserGalleryUpdateRequest
+
+###Response
+
+- CameraResponse
+- CatagoryResponse
+- CountryResponse
+
+- FavouriteActionResponse
+- FavouriteResponse
+- FavouritesResponse
+- PaletteResponse
+- PhotosPageResponse
+- UserGalleriesResponse
+- UserGalleryActionResponse
+- UserGalleryPhotoResponse
+- UserGalleryResponse
    
 ### Code
 
