@@ -4,8 +4,7 @@ The **Photography Data** folder contains the repository classes. The repository 
 
 The following repositories are in the project.
 
-* BaseRepository
-* CategortRepository
+* CategoryRepository
 * CountryRepository
 * FavouriteRepository
 * GalleryPhotoRepository
