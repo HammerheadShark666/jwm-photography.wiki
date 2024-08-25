@@ -1,4 +1,4 @@
-## Overview
+### Overview
 
 The photography site is hosted on Azure.
 
