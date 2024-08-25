@@ -10,20 +10,19 @@ All the resource are in the prod-rg-jwm-photograpy resource group.
  
 ### App Service
 
-The site is hosted on a App Service.
+The site is hosted on an App Service running on .NET 8.
 
 <img src="https://github.com/user-attachments/assets/7d221e42-377f-4345-a418-096f6393e34d" width="70%">  
 
 ### Storage 
 
-Photos are stored in the photos container in the prodstjwmphotograpy storage account.
+Photos and images are stored in the photos container in the prodstjwmphotograpy storage account.
 
 <img src="https://github.com/user-attachments/assets/d881d956-764f-4cef-98e8-31c9606e68a7" width="70%">  
 
-
 ### Environment Variables/Key Vault
 
-Variable and sensitive data is stored in environment variables and the key valult.
+Sensitive data is stored in environment variables and the key valult.
 
 <img src="https://github.com/user-attachments/assets/4a39f193-40e3-4936-8b2b-5d9d4fbe4210" width="70%">  
 
