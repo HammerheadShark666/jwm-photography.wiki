@@ -4,4 +4,6 @@ The database is an Sql Server database.
 
 And is made via the code first approach. 
 
-![Database setup 2](https://github.com/HammerheadShark666/jwm-photography/assets/103519731/9bb49863-1ace-48c8-b1a3-720b7632d8f7)
+![db1](https://github.com/user-attachments/assets/197e5c3a-7a9c-4988-8a24-768065507cbc)
+
+![db2](https://github.com/user-attachments/assets/85be909e-2e39-4d55-8268-a896991b5048)
