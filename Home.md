@@ -17,6 +17,7 @@ The project is made up of the following:
 - [Middleware](./Middleware)
 - [Models](./Models) 
 - [Services](./Services) 
+- [Views](./Views)
 
 ### Database
 
