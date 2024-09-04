@@ -1,6 +1,6 @@
 The Photography site is a sample project to demonstrate .NET MVC
 
-The solution has been created in .NET 7 with an Sql Server database. 
+The solution has been created in .NET 8 with an Sql Server database. 
 
 The project is made up of the following:
 
