@@ -6,25 +6,25 @@ The photography site is hosted on Azure.
 
 All the resource are in the prod-rg-jwm-photograpy resource group.
 
-<img src="https://github.com/user-attachments/assets/ef612422-edea-48e4-952e-ec4601b2a286" width="80%">  
+<img src="https://github.com/user-attachments/assets/ef612422-edea-48e4-952e-ec4601b2a286" width="90%">  
  
 ### App Service
 
 The site is hosted on an App Service running on .NET 8.
 
-<img src="https://github.com/user-attachments/assets/7d221e42-377f-4345-a418-096f6393e34d" width="80%">  
+<img src="https://github.com/user-attachments/assets/7d221e42-377f-4345-a418-096f6393e34d" width="90%">  
 
 ### Storage 
 
 Photos and images are stored in the photos container in the prodstjwmphotograpy storage account.
 
-<img src="https://github.com/user-attachments/assets/d881d956-764f-4cef-98e8-31c9606e68a7" width="80%">  
+<img src="https://github.com/user-attachments/assets/d881d956-764f-4cef-98e8-31c9606e68a7" width="90%">  
 
 ### Environment Variables/Key Vault
 
 Sensitive data is stored in environment variables and the key valult.
 
-<img src="https://github.com/user-attachments/assets/4a39f193-40e3-4936-8b2b-5d9d4fbe4210" width="80%">  
+<img src="https://github.com/user-attachments/assets/4a39f193-40e3-4936-8b2b-5d9d4fbe4210" width="90%">  
 
 ### Deployment
 
