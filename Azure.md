@@ -10,7 +10,7 @@ All the resource are in the prod-rg-jwm-photograpy resource group.
  
 ### App Service
 
-The site is hosted on an App Service running on .NET 8.
+The site is hosted on an App Service running on .NET 8 in a Windows OS.
 
 <img src="https://github.com/user-attachments/assets/7d221e42-377f-4345-a418-096f6393e34d" width="100%">  
 
@@ -22,7 +22,7 @@ Photos and images are stored in the photos container in the prodstjwmphotograpy 
 
 ### Environment Variables/Key Vault
 
-Sensitive data is stored in environment variables and the key valult.
+Sensitive data is stored in environment variables and the key vault.
 
 <img src="https://github.com/user-attachments/assets/4a39f193-40e3-4936-8b2b-5d9d4fbe4210" width="100%">  
 
@@ -34,7 +34,7 @@ The app service is integrated with GitHub to provide continuous integration and 
  
 ### Database
 
-The database is a Sql Server database, which is in the rg-db-free resource group.
+The database is an Sql Server database, which is in the rg-db-free resource group.
 
 <img src="https://github.com/user-attachments/assets/7d515749-75a8-4172-a682-6648013f3a39" width="90%">  
 
