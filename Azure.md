@@ -36,7 +36,7 @@ The app service is integrated with GitHub to provide continuous integration and 
 
 The database is a Sql Server database, which is in the rg-db-free resource group.
 
-<img src="https://github.com/user-attachments/assets/7d515749-75a8-4172-a682-6648013f3a39" width="70%">  
+<img src="https://github.com/user-attachments/assets/7d515749-75a8-4172-a682-6648013f3a39" width="90%">  
 
 
 
