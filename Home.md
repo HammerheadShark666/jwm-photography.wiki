@@ -2,7 +2,7 @@ The Photography site is a sample project to demonstrate .NET MVC
 
 The solution has been created in .NET 8 with an Sql Server database and is hosted on Azure.
 
-[https://prod-ap-jwm-photography.azurewebsites.net/](John Miller Photography)
+Website: [John Miller Photography](https://prod-ap-jwm-photography.azurewebsites.net)
  
 The project is made up of the following:
 
