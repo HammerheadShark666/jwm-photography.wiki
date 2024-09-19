@@ -9,8 +9,10 @@ The database is an Sql Server database hosted on Azure and is made via the code 
 
 #### <u>Sql Server Database</u>
 
-<img src="https://github.com/user-attachments/assets/197e5c3a-7a9c-4988-8a24-768065507cbc" width="40%"/>  
+<img src="https://github.com/user-attachments/assets/d1dc37de-6f02-42ef-88ee-80287c32a791" width="40%"/>   
 
 &nbsp;
 
-<img src="https://github.com/user-attachments/assets/85be909e-2e39-4d55-8268-a896991b5048" width="40%"/>  
+<img src="https://github.com/user-attachments/assets/119c1b52-bb59-4bfe-be0f-ea94c09ad410" width="25%"/>  
+
+ 
