@@ -5,7 +5,7 @@ The database is an Sql Server database hosted on Azure and is made via the code 
 #### <u>Database Diagram</u>
   
 
-<img src="https://github.com/user-attachments/assets/26b508b9-cc72-4f36-8078-132378e07c1c" width="70%"/>  
+<img src="https://github.com/user-attachments/assets/26b508b9-cc72-4f36-8078-132378e07c1c" width="80%"/>  
 
 #### <u>Sql Server Database</u>
 
