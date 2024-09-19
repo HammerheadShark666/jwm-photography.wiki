@@ -1,9 +1,16 @@
 ### Overview
+  
+The database is an Sql Server database hosted on Azure and is made via the code first approach. 
 
-The database is an Sql Server database.
+#### <u>Database Diagram</u>
+  
 
-And is made via the code first approach. 
+<img src="https://github.com/user-attachments/assets/26b508b9-cc72-4f36-8078-132378e07c1c" width="70%"/>  
 
-![db1](https://github.com/user-attachments/assets/197e5c3a-7a9c-4988-8a24-768065507cbc)
+#### <u>Sql Server Database</u>
 
-![db2](https://github.com/user-attachments/assets/85be909e-2e39-4d55-8268-a896991b5048)
+<img src="https://github.com/user-attachments/assets/197e5c3a-7a9c-4988-8a24-768065507cbc" width="40%"/>  
+
+&nbsp;
+
+<img src="https://github.com/user-attachments/assets/85be909e-2e39-4d55-8268-a896991b5048" width="40%"/>  
