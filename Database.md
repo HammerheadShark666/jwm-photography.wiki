@@ -13,6 +13,5 @@ The database is an Sql Server database hosted on Azure and is made via the code 
 
 &nbsp;
 
-<img src="https://github.com/user-attachments/assets/119c1b52-bb59-4bfe-be0f-ea94c09ad410" width="25%"/>  
-
+<img src="https://github.com/user-attachments/assets/bee77f0e-f7d6-4d4e-aeb8-c3116e038707" width="35%"/>
  
